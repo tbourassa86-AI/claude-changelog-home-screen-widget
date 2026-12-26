@@ -1,0 +1,16 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "Top story of claude.com/changelog on a peach card titled Claude Changelog; how many entries are new since the person last looked; a product filter; the other new entries as rows with real titles; a Caught up button; each row opens its entry",
+  "asked": "white with terracotta accents, top story on a peach card titled Claude Changelog, product filter, look like a reference picture",
+  "theme": false,
+  "build": "news",
+  "things": ["release note card", "version tag", "bookmark ribbon", "page corner", "tab chip", "ticket stub"],
+  "ideas": [
+    {"name": "Peach story card", "body": "White ground, a peach card at the top holds the title and the top story; terracotta chips below filter the products; rows under it", "holds": "card = top story, chips = product filter, dot = new", "detail": "no shadows, no icons beyond a dot", "own": false, "ground": "#FFFFFF #F4A582 #C4552D #FFE3D3 / dark #1B1512", "type": "default", "rows": "terracotta dot for new, 2-line title, product and date in gray", "fit": 5, "calm": false},
+    {"name": "Version tag", "body": "Tall tag shape in terracotta with the count of new entries, title beside it", "holds": "tag = new count", "detail": "no rows in small", "own": false, "ground": "#FFFFFF #C4552D #FFE3D3 / dark #1B1512", "type": "rounded", "rows": "tag then title", "fit": 3, "calm": false},
+    {"name": "Page corner", "body": "A folded page corner in peach on the top right with the top story under it", "holds": "corner = date", "detail": "no chips in small", "own": false, "ground": "#FFFFFF #FFD9C2 #C4552D / dark #1B1512", "type": "default", "rows": "date column then title", "fit": 3, "calm": false},
+    {"name": "Calm white page", "body": "White card, ink text, one terracotta dot for new entries and terracotta chips", "holds": "dot = new, chip = product", "detail": "no peach card", "own": false, "ground": "#FFFFFF #C4552D / dark #1B1512", "type": "default", "rows": "title over gray meta", "fit": 4, "calm": true}
+  ],
+  "pick": "Peach story card"
+}
